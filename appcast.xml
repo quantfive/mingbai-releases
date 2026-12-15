@@ -3,6 +3,21 @@
     <channel>
         <title>Mingbai</title>
         <item>
+            <title>0.2.0</title>
+            <pubDate>Tue, 15 Dec 2026 04:54:24 +0000</pubDate>
+            <sparkle:version>0.2.0</sparkle:version>
+            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Mingbai 0.2.0</h2><h3>Added</h3><ul><li>Pinyin in the hover capsule is colored by tone (follows the Tone colors setting).</li></ul><h3>Changed</h3><ul><li>New app icon that matches the Mingbai logo.</li><li>Mingbai uses far less memory and CPU in the background: the dictionary is memory-mapped, hovers over blank space or non-Chinese text no longer trigger OCR, and idle hover monitoring only listens for pointer movement.</li></ul><h3>Fixed</h3><ul><li>The common reading shows first for characters like 都, 家 and 要; capitalized pinyin gets tone marks; rare Han characters are recognized; other readings appear in the dictionary popover.</li><li>Hover lookup keeps working when Accessibility hit-testing fails or only Screen Recording is granted, works in Chrome, Arc, VS Code, Slack, Notion and other Chromium/Electron apps, and handles multi-column, mixed-language and small text better. The popover dismisses on scroll, Escape or app switch, settings are remembered, and anonymous analytics are opt-in.</li></ul>
+]]></description>
+            <enclosure url="https://quantfive.github.io/mingbai-releases/downloads/Mingbai-0.2.0.zip" length="6021356" type="application/octet-stream" sparkle:edSignature="5HBf4uPB1M9LeqYBnrmnH6+M2kgxDuyoZmImX0TL5YAQ5pMvwBU3gv/Hs0UefHjf7CxVvzq5kx4rxgAXMKEdBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://quantfive.github.io/mingbai-releases/downloads/Mingbai0.2.0-0.1.1.delta" sparkle:deltaFrom="0.1.1" length="553978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="980432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QgAS7sSYlX3ihWuvHtGJY7GblLmj69HF94ai6wagfdA36fke+Om1O8GAYJ6ZhZoumnLsgnRMiRxpClqUb2gNAA=="/>
+                <enclosure url="https://quantfive.github.io/mingbai-releases/downloads/Mingbai0.2.0-0.1.0.delta" sparkle:deltaFrom="0.1.0" length="561562" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="980432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QKnBc4s+0DI9DNk+Bddu/N3+16283QCfTMhpTW/xa0n/+BW2pC/yD3R9UV3pw1IoS3RF2daJndkj/7CIxHvCDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.1</title>
             <pubDate>Wed, 24 Jun 2026 00:57:29 +0000</pubDate>
             <sparkle:version>0.1.1</sparkle:version>
