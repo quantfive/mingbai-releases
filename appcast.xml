@@ -3,6 +3,31 @@
     <channel>
         <title>Mingbai</title>
         <item>
+            <title>0.2.5</title>
+            <pubDate>Wed, 16 Dec 2026 03:50:03 +0000</pubDate>
+            <sparkle:version>0.2.5</sparkle:version>
+            <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Mingbai 0.2.5</h2>
+<ul>
+<li>Fixes a crash: Mingbai now finds its dictionary inside the app, so it no longer crashes on the first lookup on a Mac other than the one that built it.</li>
+<li>Hover lookups read vertical Chinese text (manga, vertical e-books) and match words that wrap between columns.</li>
+<li>New Manga mode, and popovers that open beside vertical text.</li>
+<li>A 。 or ， at the foot of a vertical column is no longer read into the last character.</li>
+<li>Settings opens large enough to show every section, and can be resized.</li>
+<li>A hung text-recognition helper slows at most one hover, and clicking during a lookup no longer pops a card over what you clicked.</li>
+<li>Uses less memory: hovering manga pages stays well under 100 MB, and Mingbai settles back near its launch footprint about 30 seconds after you stop hovering.</li>
+</ul>
+]]></description>
+            <enclosure url="https://quantfive.github.io/mingbai-releases/downloads/Mingbai-0.2.5.zip" length="6113422" type="application/octet-stream" sparkle:edSignature="6gB4ctypnRsClO7wSUvu4YbqHbNSH9Z8St8qvDdQhlWgufrAHrVvmo3eXj9bB2ZGTTtbbXgd2xeqlzLzbHZ5BA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://quantfive.github.io/mingbai-releases/downloads/Mingbai0.2.5-0.2.0.delta" sparkle:deltaFrom="0.2.0" length="243306" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3EGkPWUtO5qjAxWTz9QZWu69K022emrhW7CzbTzkLMRKZA66hhnKukZRkeEmqyXgdv79pYXEMHihy/CwVUGuCQ=="/>
+                <enclosure url="https://quantfive.github.io/mingbai-releases/downloads/Mingbai0.2.5-0.1.1.delta" sparkle:deltaFrom="0.1.1" length="637090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="980432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MkOS9uX48l++O2WBV+FB0OvGsLsgHJzWog/3eo2/MSUe0q20K3B1vJc/dju7RJojNFUBn6BEdja8YZqbvZcUCg=="/>
+                <enclosure url="https://quantfive.github.io/mingbai-releases/downloads/Mingbai0.2.5-0.1.0.delta" sparkle:deltaFrom="0.1.0" length="641466" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="980432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dL8TK8z8aDdG0HaV3AkTPBqr9904VzwhmkJFSB1f+C2484S7WxxG9EUCscpAvekPWlqbHxwHAxaOHSx1jN7QDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.2.0</title>
             <pubDate>Tue, 15 Dec 2026 04:54:24 +0000</pubDate>
             <sparkle:version>0.2.0</sparkle:version>
@@ -38,22 +63,6 @@
             <sparkle:deltas>
                 <enclosure url="https://quantfive.github.io/mingbai-releases/downloads/Mingbai0.1.1-0.1.0.delta" sparkle:deltaFrom="0.1.0" length="110394" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="980432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="D8lBU6Vnn2xnn8L0mnSp3DLLb8BivEHRSgSf1GBl++BOcdraT7iJEvnM4JlLUBybxZ9EE9H1kNTQKdTKroY9Aw=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Mon, 15 Jun 2026 05:23:57 +0000</pubDate>
-            <sparkle:version>0.1.0</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>Mingbai 0.1.0</h2>
-<h3>Added</h3>
-<ul>
-<li>Show an Update Available item in the menu bar when Sparkle finds a new version.</li>
-<li>Add Changie release fragments and generated Sparkle release notes.</li>
-</ul>
-]]></description>
-            <enclosure url="https://quantfive.github.io/mingbai-releases/downloads/Mingbai-0.1.0.zip" length="6856891" type="application/octet-stream" sparkle:edSignature="0MQoj475nITPsiNSQlKiMe0G+61jXuCo3KaCNmGFZygcOsNsyIUk9qUx6htDSFEg2anl+JeLhEc8zdeZ0jmRAA=="/>
         </item>
     </channel>
 </rss>
